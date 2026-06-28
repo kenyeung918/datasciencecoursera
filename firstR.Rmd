@@ -1,0 +1,15 @@
+
+# Load tibble package
+library(tibble)
+
+# Print a message
+print("Hello R!")
+
+# Create a tibble
+result <- tibble(
+  Name   = c("Ken", "Charles"),
+  Score  = c(99, 88)
+)
+
+# Display tibble
+print(result)
